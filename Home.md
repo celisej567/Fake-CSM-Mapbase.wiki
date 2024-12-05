@@ -17,7 +17,7 @@ If you will have problems like "Visual Studio 2013 asks me to register it with a
 5. Open `games.sln` with `VS 2013` or `VS 2019`.
 6. In right side you probably can find `Client[HL2]` `Client[Episodic]` `Server[HL2]` `Server[Episodic]`.
 7. Hold `CTRL` button on your keyboard and click on `Client[Which hl2 game your mod based on]` and `Server[Which hl2 game your mod based on]`, right click -> `Build`. 
-8. After some time you will get .dll files, but you need to find them. Go to `game` folder that are IN THE **SAME FOLDER** WITH  `src`, the go to `mod_(hl2 or episodic)/bin`. Copy and paste it in `bin` folder in your mod.
+8. After some time you will get .dll files, but you need to find them. Go to `game` folder that are IN THE **SAME FOLDER** WITH  `src`, go to `mod_(hl2 or episodic)/bin`. Copy and paste it in `bin` folder in your mod.
 
 ###  WE ARE NOT DONE YET!
 
